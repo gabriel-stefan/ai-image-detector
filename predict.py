@@ -10,10 +10,10 @@ import torchvision.transforms as T
 from torch.amp import autocast 
 
 DATA_DIR = "./data/validation/val_images" 
-MODEL_PATH = "best_model_convnext.pth"   
+MODEL_PATH = "./trained_models/best_model_swin_large.pth"   
 MODEL_NAME = "convnext_large"             
 OUTPUT_FILE = "submission.csv" 
-BATCH_SIZE = 48                          
+BATCH_SIZE = 32                         
 IMAGE_SIZE = 384                     
 DEVICE = "cuda"
 
