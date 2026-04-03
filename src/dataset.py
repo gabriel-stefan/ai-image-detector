@@ -1,7 +1,7 @@
 import numpy as np
 import albumentations as A
 from albumentations.pytorch import ToTensorV2
-from base_dataset import AIGenDetDataset
+from src.base_dataset import AIGenDetDataset
 
 class RobustWrapper(AIGenDetDataset):
     def __init__(self, shard_dir, is_training=True):
@@ -9,7 +9,7 @@ class RobustWrapper(AIGenDetDataset):
         
         self.is_training = is_training
         
-        TARGET_SIZE = 384 
+        TARGET_SIZE = 448
         
         if is_training:
             self.transform = A.Compose([

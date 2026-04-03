@@ -1,3 +1,5 @@
 .env
 .vscode
 /trained_models
+/other_models
+submission/weights
